@@ -84,8 +84,8 @@
 ---
 
 ### ขั้นตอนที่ 3: ติดตั้งม็อด FM27 AutoTraining
-1. ดาวน์โหลดไฟล์ **`FM27AutoTraining-v1.0.0.zip`** จากหน้า **[GitHub Releases](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)** ของ Repo นี้เท่านั้น
-2. แตกไฟล์ **`FM27AutoTraining-v1.0.0.zip`** แล้วนำโฟลเดอร์ `BepInEx` ไปวางทับลงใน **โฟลเดอร์หลักของเกม FM27** (หรือคัดลอกโฟลเดอร์ `FM27AutoTraining` ไปวางใน `BepInEx\plugins\`)
+1. ดาวน์โหลดไฟล์ **`FM27AutoTraining-v1.0.1.zip`** จากหน้า **[GitHub Releases](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)** ของ Repo นี้เท่านั้น
+2. แตกไฟล์ **`FM27AutoTraining-v1.0.1.zip`** แล้วนำโฟลเดอร์ `BepInEx` ไปวางทับลงใน **โฟลเดอร์หลักของเกม FM27** (หรือคัดลอกโฟลเดอร์ `FM27AutoTraining` ไปวางใน `BepInEx\plugins\`)
 3. ตรวจสอบตำแหน่งไฟล์สุดท้าย **ต้องเรียงตรงตามนี้เป๊ะ**:
    ```text
    Football Manager 27\
