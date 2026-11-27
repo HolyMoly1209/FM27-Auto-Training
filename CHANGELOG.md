@@ -7,4 +7,3 @@
 - **Individual Training & Trait Advisor**: สแกนแผนหลัก (IP/OOP) และนักเตะทั้งทีม แนะนำบทบาทการซ้อม, Additional Focus, ความหนัก และคำแนะนำฝึก/ลบ Player Traits พร้อมเหตุผลภาษาไทยและตัวเลือกปรับแต่งรายคน
 - **Mentoring Group Builder**: จัดกลุ่มพี่เลี้ยงแบบ 3 คน/กลุ่ม (`1 รุ่นพี่ + 2 รุ่นน้อง`) แยกตามตำแหน่ง (`GK` / `DEF` / `MID` / `ATT`) พร้อมตัวเลือกเปิด/ปิดการดูค่าพลังแฝง (`ใช้พลังแฝง: ON/OFF`)
 - **Tactical War Room UI (F8)**: หน้าต่าง Overlay แบบ Native Unity UIElements รองรับภาษาไทยคมชัดและปรับขนาดอัตโนมัติตั้งแต่ `1080p` ถึง `4K`
-- **Hardened Closed-Source Release**: ปิดโหมด Developer Diagnostics ในเวอร์ชันสาธารณะ พร้อมเข้ารหัสข้อมูลภายในและตรวจความแท้จริงด้วย `SHA256SUMS.txt`
