@@ -84,14 +84,9 @@
 ---
 
 ### ขั้นตอนที่ 3: ติดตั้งม็อด FM27 AutoTraining
-1. ดาวน์โหลดไฟล์ **`FM27AutoTraining-v1.0.0.zip`** (และไฟล์ `SHA256SUMS.txt`) จากหน้า **[GitHub Releases](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)** ของ Repo นี้เท่านั้น
-2. *(แนะนำ)* ตรวจสอบความถูกต้องของไฟล์ด้วย SHA-256 เพื่อยืนยันว่าเป็นไฟล์แท้ไม่ถูกดัดแปลง (เปิด PowerShell ในโฟลเดอร์ที่ดาวน์โหลด):
-   ```powershell
-   Get-FileHash .\FM27AutoTraining-v1.0.0.zip -Algorithm SHA256
-   ```
-   เทียบค่า Hash ที่ได้กับไฟล์ `SHA256SUMS.txt` ในหน้า Release ให้ตรงกันทุกตัวอักษร
-3. แตกไฟล์ **`FM27AutoTraining-v1.0.0.zip`** แล้วนำโฟลเดอร์ `BepInEx` ไปวางทับลงใน **โฟลเดอร์หลักของเกม FM27** (หรือคัดลอกโฟลเดอร์ `FM27AutoTraining` ไปวางใน `BepInEx\plugins\`)
-4. ตรวจสอบตำแหน่งไฟล์สุดท้าย **ต้องเรียงตรงตามนี้เป๊ะ**:
+1. ดาวน์โหลดไฟล์ **`FM27AutoTraining-v1.0.0.zip`** จากหน้า **[GitHub Releases](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)** ของ Repo นี้เท่านั้น
+2. แตกไฟล์ **`FM27AutoTraining-v1.0.0.zip`** แล้วนำโฟลเดอร์ `BepInEx` ไปวางทับลงใน **โฟลเดอร์หลักของเกม FM27** (หรือคัดลอกโฟลเดอร์ `FM27AutoTraining` ไปวางใน `BepInEx\plugins\`)
+3. ตรวจสอบตำแหน่งไฟล์สุดท้าย **ต้องเรียงตรงตามนี้เป๊ะ**:
    ```text
    Football Manager 27\
    └── BepInEx\
@@ -160,7 +155,7 @@
 
 - **ไฟล์ตั้งค่า:** `<FM27 Game Folder>\BepInEx\Config\com.fm27.autotraining.cfg` *(สร้างอัตโนมัติหลังเข้าเกมครั้งแรก)*
 - **ไฟล์บันทึกการทำงาน (Log):** `<FM27 Game Folder>\BepInEx\plugins\FM27AutoTraining\FM27AutoTraining.log`
-  > **หมายเหตุ:** ไฟล์ `FM27AutoTraining.log` ในเวอร์ชันสาธารณะจะถูก **เข้ารหัสไว้เพื่อความปลอดภัย** (หากเปิดด้วย Notepad จะเห็นเป็นข้อความเข้ารหัส `FM27LOG1:...` ซึ่งเป็นอาการปกติ) คุณสามารถแนบไฟล์นี้ส่งให้ผู้พัฒนาในหน้า GitHub Issues เพื่อช่วยตรวจสอบและแก้บั๊กได้ตามปกติทันที
+  > **หมายเหตุ:** ไฟล์ `FM27AutoTraining.log` ในเวอร์ชันสาธารณะจะถูก **เข้ารหัสไว้เพื่อความปลอดภัย** (หากเปิดด้วย Notepad จะเห็นเป็นข้อความเข้ารหัส `FM27LOG1:...` ซึ่งเป็นอาการปกติ) หากพบบั๊กสามารถส่งไฟล์นี้ให้ผู้พัฒนาทาง Facebook: [https://www.facebook.com/nattawut.saetiew.370/](https://www.facebook.com/nattawut.saetiew.370/) เพื่อช่วยตรวจสอบและแก้ไขได้ทันที
 
 ---
 
@@ -174,9 +169,7 @@
 
 ### 2. กรณี Windows Defender หรือ Antivirus แจ้งเตือนไฟล์
 - ตัวม็อดมีการเข้ารหัส/อำพรางโครงสร้างโค้ดภายใน (Obfuscation) เพื่อป้องกันผู้ไม่หวังดีแกะโค้ดไปดัดแปลงขายต่อ ซึ่งบางครั้งระบบตรวจจับแบบ Heuristic ของ Antivirus อาจเข้าใจผิด (False Positive) ได้แม้จะเป็นไฟล์ปลอดภัย
-- **วิธีเช็กความบริสุทธิ์ของไฟล์:**
-  1. ดาวน์โหลดจาก **[หน้า Releases ทางการของ Repo นี้เท่านั้น](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)**
-  2. ตรวจค่า **SHA-256** ด้วย PowerShell ให้ตรงกับ `SHA256SUMS.txt` ทุกตัวอักษร
+- แนะนำให้ดาวน์โหลดจาก **[หน้า Releases ทางการของ Repo นี้เท่านั้น](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)**
 - หากไฟล์ถูกลบหรือกักกันโดย Windows Defender สามารถเพิ่มข้อยกเว้นเฉพาะโฟลเดอร์เกมได้:  
   `Windows Security` → `Virus & threat protection` → `Manage settings` → `Exclusions` → `Add an exclusion (Folder)` → เลือกโฟลเดอร์ `Football Manager 27`
 
@@ -191,5 +184,5 @@
 
 ## แจ้งปัญหา & ลิขสิทธิ์
 
-- **แจ้งบั๊ก / เสนอแนะ:** เปิดแจ้งปัญหาได้ที่แท็บ **[Issues](https://github.com/HolyMoly1209/FM27-Auto-Training/issues)** พร้อมแนบไฟล์ `FM27AutoTraining.log` และ `BepInEx\LogOutput.log`
+- **แจ้งบั๊ก / ส่งไฟล์ Log:** ส่งไฟล์ `FM27AutoTraining.log` พร้อมรายละเอียดปัญหาได้ที่ Facebook ผู้พัฒนา: **[https://www.facebook.com/nattawut.saetiew.370/](https://www.facebook.com/nattawut.saetiew.370/)**
 - **ลิขสิทธิ์:** ดูรายละเอียดในไฟล์ [LICENSE](./LICENSE) (All Rights Reserved — แจกฟรีสำหรับใช้งานส่วนตัวเท่านั้น ห้ามจำหน่าย ห้ามแกะไฟล์ ห้ามดัดแปลงหรือแจกซ้ำเพื่อหารายได้)
