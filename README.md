@@ -106,7 +106,7 @@
 ---
 
 ### ขั้นที่ 3: ลงม็อด FM27 AutoTraining
-1. โหลดไฟล์ **`FM27AutoTraining-v1.1.0.zip`** จากหน้า **[Releases ของเว็บนี้](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)**
+1. โหลดไฟล์ **`FM27AutoTraining-v1.1.1.zip`** จากหน้า **[Releases ของเว็บนี้](https://github.com/HolyMoly1209/FM27-Auto-Training/releases)**
 2. แตกไฟล์ออกมา แล้วลากโฟลเดอร์ `BepInEx` ไปวางทับลงใน **โฟลเดอร์เกม FM27** ได้เลย *(หรือก๊อปโฟลเดอร์ `FM27AutoTraining` ไปวางไว้ใน `BepInEx\plugins\`)*
 3. เช็กตำแหน่งไฟล์รอบสุดท้าย ให้เรียงตามนี้เป๊ะๆ ครับ:
    ```text
